@@ -1,0 +1,10 @@
+{
+    "instance_id": "lift_wrong_action_dim",
+    "problem_statement": "The simulation script crashes with an action dimension mismatch error. The Panda robot in robosuite expects a 7-dimensional action vector (6 OSC + 1 gripper), but the script is sending an 8-dimensional action. Fix the script so that it runs without crashing.",
+    "sim_config": {
+        "env_name": "Lift",
+        "robots": "Panda"
+    },
+    "success_threshold": 1.0,
+    "success_metric": "completed_without_crash"
+}

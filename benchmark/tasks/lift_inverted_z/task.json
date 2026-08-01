@@ -1,0 +1,10 @@
+{
+    "instance_id": "lift_inverted_z",
+    "problem_statement": "The simulation script runs without errors, but the robot moves away from the cube instead of toward it. The Z-component of the movement delta is negated, causing the robot to drift upward instead of descending toward the cube on the table. Fix the script so the robot moves correctly toward the cube.",
+    "sim_config": {
+        "env_name": "Lift",
+        "robots": "Panda"
+    },
+    "success_threshold": 1.0,
+    "success_metric": "task_success"
+}

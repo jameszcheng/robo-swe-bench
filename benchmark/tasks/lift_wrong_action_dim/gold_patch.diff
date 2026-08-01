@@ -1,0 +1,12 @@
+--- a/buggy_script.py
++++ b/buggy_script.py
+@@ -40,8 +40,8 @@
+
+     for step in range(200):
+-        # BUG: Action is 8-dim, but Panda expects 7-dim (6 OSC + 1 gripper)
+-        action = np.zeros(8)
++        # Panda expects 7-dim action: 6 OSC + 1 gripper
++        action = np.zeros(7)
+
+         # Simple policy: move toward the cube
+         if "robot0_eef_pos" in obs and "cube_pos" in obs:

@@ -1,0 +1,16 @@
+--- a/buggy_script.py
++++ b/buggy_script.py
+@@ -53,8 +53,11 @@
+             if dist < 0.02:
+                 action[2] = 1.0  # Move up to lift
+
+-        # BUG: Gripper action is always -1 (open). Should close (1) when near cube.
+-        action[6] = -1
++        # Close gripper when near the cube, open otherwise
++        if "robot0_eef_pos" in obs and "cube_pos" in obs:
++            dist = np.linalg.norm(obs["cube_pos"] - obs["robot0_eef_pos"])
++            action[6] = 1 if dist < 0.03 else -1
++        else:
++            action[6] = -1
+
+         obs, reward, done, info = env.step(action)

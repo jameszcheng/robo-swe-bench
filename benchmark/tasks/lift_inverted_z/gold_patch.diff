@@ -1,0 +1,10 @@
+--- a/buggy_script.py
++++ b/buggy_script.py
+@@ -49,9 +49,6 @@
+             action[:3] = delta * 5.0
+
+-            # BUG: Negate Z-component — robot moves away from cube vertically
+-            action[2] = -action[2]
+-
+             # Close gripper when near
+             dist = np.linalg.norm(delta)

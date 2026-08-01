@@ -1,0 +1,10 @@
+{
+    "instance_id": "lift_no_gripper_close",
+    "problem_statement": "The simulation script runs without errors, but the robot never successfully lifts the cube. The issue is that the gripper never closes to grasp the object — the gripper action is always set to -1 (fully open). Fix the script so the robot closes its gripper when near the cube and successfully lifts it.",
+    "sim_config": {
+        "env_name": "Lift",
+        "robots": "Panda"
+    },
+    "success_threshold": 1.0,
+    "success_metric": "task_success"
+}

@@ -1,0 +1,13 @@
+# Provider: "anthropic" or "together"
+provider: together
+# Together AI models: meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8
+# Anthropic models: claude-sonnet-4-6
+model: meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8
+max_turns: 15
+timeout_seconds: 120
+
+camera:
+  name: agentview
+  width: 256
+  height: 256
+  num_frames: 5  # number of frames to capture during sim
